@@ -70,18 +70,16 @@ O app utiliza a API **OpenWeatherMap** para obter os dados meteorológicos.
 Formato geral da URL:
 
 ```
-https://api.openweathermap.org/data/2.5/weather?q={nome_da_cidade}&appid={sua_chave_de_api}&units=metric
+http://agent-weathermap-env-env.eba-6pzgqekp.us-east-2.elasticbeanstalk.com/api/weather?city={nome_da_cidade}&days=7&APPID=AgentWeather2024_a8f3b9c1d7e2f5g6h4i9j0k1l2m3n4o5p6
 ```
 
-### Exemplo para a cidade **London**:
+### Exemplo para a cidade **Passos**:
 
 ```
-https://api.openweathermap.org/data/2.5/weather?q=London&appid=SUA_CHAVE_API_AQUI&units=metric
+http://agent-weathermap-env-env.eba-6pzgqekp.us-east-2.elasticbeanstalk.com/api/weather?city=passos&days=7&APPID=AgentWeather2024_a8f3b9c1d7e2f5g6h4i9j0k1l2m3n4o5p6
 ```
 
-> 🔑 **Importante:** Crie sua chave gratuita em: [https://openweathermap.org/api](https://openweathermap.org/api)
 
----
 
 
 
