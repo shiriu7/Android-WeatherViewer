@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">WeatherViewer</string>
+    <string name="city_hint">Digite a cidade (Ex: Passos, MG, BR)</string>
+    <string name="search_button_description">Buscar Previsão</string>
+
+    <string name="humidity_format">Umidade: %1$d%%</string>
+</resources>
